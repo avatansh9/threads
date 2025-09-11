@@ -1,4 +1,4 @@
-# 🧵 **Threads 
+# 🧵 Threads 
 
 A **production-grade social networking platform** inspired by **Threads**, rebuilt from the ground up with **Next.js 15+** and a **Figma-driven UI**.  
 This repository demonstrates **scalable architecture**, **real-time features**, and a **pixel-perfect responsive design** ready for deployment.

@@ -10,9 +10,6 @@ Welcome to **Threads Clone — Redesigned**: a full-stack social platform inspir
 
 - **Framework**: Next.js 15+ (App Router, layout route groups, SSR).  
 - **Design**: Implemented from Figma with responsive, accessible components.  
-- **Community**: Active Discord with 27k+ developers for help, quick feedback, and collaboration.
-
-Join us: <https://discord.com/invite/n6EdbFJ>
 
 ---
 

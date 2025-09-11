@@ -67,10 +67,3 @@ Welcome to **Threads Clone — Redesigned**: a full-stack social platform inspir
 > Pattern: keep business logic in small, testable service modules — controllers/handlers call services which talk to DB & external APIs.
 
 ---
-
-## 🛠 Local Setup (Quick Start)
-
-1. Clone the repo
-```bash
-git clone <repo-url>
-cd threads-clone
